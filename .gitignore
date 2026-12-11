@@ -1,0 +1,7 @@
+*.exe
+build/
+play/
+saves/
+screenshots/
+work/
+.locks/
